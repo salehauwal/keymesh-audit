@@ -23,4 +23,4 @@ python keymesh_audit.py .
 
 ## Live Control Plane & Demo
 - **Interactive Control Plane:** https://usekeymesh.tech
-- **90s Exploit-to-Remediation Demo:** https://youtu.be
+- **90s Exploit-to-Remediation Demo:** [https://youtu.be](https://youtu.be/3GazL0uDhqM)
