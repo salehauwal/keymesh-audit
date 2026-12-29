@@ -16,11 +16,11 @@ pip install git+https://github.com/salehauwal/keymesh-audit.git
 
 Or inspect and run the single-file script directly:
 ```bash
-git clone https://github.com
-cd keymesh
+git clone https://github.com/salehauwal/keymesh-audit.git
+cd keymesh-audit
 python keymesh_audit.py .
 ```
 
 ## Live Control Plane & Demo
 - **Interactive Control Plane:** https://usekeymesh.tech
-- **90s Exploit-to-Remediation Demo:** [https://youtu.be](https://youtu.be/3GazL0uDhqM)
+- **90s Exploit-to-Remediation Demo:** (https://youtu.be/3GazL0uDhqM)
