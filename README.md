@@ -11,7 +11,7 @@ Autonomous AI agents and MCP servers frequently inherit long-lived static creden
 
 Install directly from GitHub:
 ```bash
-pip install git+https://github.com
+pip install git+https://github.com/salehauwal/keymesh-audit.git
 keymesh-audit .
 ```
 
