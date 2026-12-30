@@ -1,14 +1,13 @@
-﻿[build-system]
+[build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "keymesh-audit"
-version = "0.4.0"
-description = "Zero-network blast-radius scanner and ephemeral credential auditor for AI agents and MCP servers"
+version = "0.1.0"
+description = "Zero-network blast-radius scanner and runtime memory isolation CLI for AI agents and MCP servers"
 readme = "README.md"
 requires-python = ">=3.8"
-authors = [{ name = "Saleh Muhammad Auwal", email = "salehmuhammadauwal0@gmail.com" }]
 
 [project.scripts]
 keymesh-audit = "keymesh_audit:main"
